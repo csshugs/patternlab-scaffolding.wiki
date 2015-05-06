@@ -1,1 +1,2 @@
 [Roadmap](roadmap)
+[Contributing](contributing)
