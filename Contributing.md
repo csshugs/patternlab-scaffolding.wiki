@@ -1,0 +1,1 @@
+Work in local topic branches. When the new feature is tested, it gets merged into the 'develop' branch. The 'develop' branch collects all work until all features of the current version on the [roadmap] is done.
