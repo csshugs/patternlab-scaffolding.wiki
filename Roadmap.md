@@ -4,3 +4,4 @@
 - [ ] [gemfile](https://github.com/csshugs/patternlab-scaffolding/pull/2)
 - [ ] enhance documentation
 - [ ] improve grunt tasks in order to get fast tasks (Sass compiling etc.)
+- [ ] add jshint task for custom made JavaScript
