@@ -9,6 +9,7 @@ Patternlab-scaffolding offers a few grunt tasks for you.
 - It compiles Sass, autoprefixes any vendor-specific properties and lints the compiled CSS.
 
 ### `$ grunt dev`
+`$ grunt dev` extends the `$ grunt`-task
 
 ### `$ grunt sync`
 
