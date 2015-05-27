@@ -16,5 +16,5 @@ When the project already exists and you want to get it running on your local mac
 
 ---
 
-#####[Changelog](Changelog)
 #####[Contributing](Contributing)
+#####[Changelog](Changelog)
