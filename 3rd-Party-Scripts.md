@@ -34,4 +34,4 @@ The path to every JavaScript library/plugin referenced in `grunt/bowercopy.js` g
 Subsequently you must restart grunt.
 
 ### Cms
-A single concatenated `vendor.min.js`-file is delivered for the cms which you can reference for once in the foot-template of your cms. This file contains every JavaScript library/plugin you specified in `grunt/bowercopy.js`.
+A single concatenated `vendor.min.js`-file is delivered to the cms js-directory which you can reference for once in the foot-template of your cms. This file contains every JavaScript library/plugin you specified in `grunt/bowercopy.js`.
