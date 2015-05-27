@@ -14,3 +14,20 @@ plugins: {
     dest: '<%= globalConfig.source.js %>/vendor/plugins'
 }
 ```
+
+For automatic injection in the HTML, go to `source/_patterns/00-atoms/00-meta/_01-foot.mustache` and add the injector-comments to the template:
+```mustache
+
+    <!--DO NOT REMOVE-->
+    {% pattern-lab-foot %}
+
+    <!-- injector:js -->
+    <!-- endinjector -->
+
+    </body>
+</html>
+```
+
+The path to every JavaScript library/plugin referenced in `grunt/bowercopy.js` gets automatically injected between the comments now.
+
+You must restart grunt now.
