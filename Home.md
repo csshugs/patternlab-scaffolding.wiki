@@ -11,3 +11,4 @@ When the project already exists and you want to get it running on your local mac
 #####[Working with patternlab-scaffolding](Working-with-patternlab-scaffolding)
 #####[Using 3rd party JavaScript](3rd-Party-Scripts)
 #####[Grunt tasks](Grunt-tasks)
+#####[Configuring Grunt tasks](Configuring-Grunt-tasks)
