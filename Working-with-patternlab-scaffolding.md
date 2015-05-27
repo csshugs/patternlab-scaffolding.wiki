@@ -18,4 +18,14 @@ cms: {
     fonts: 'cms/fonts'
 }
 ```
-By these default settings, the CSS/JavaScript/Fonts will go into a `cms/` folder in the projects' root directory. To match the path, e.g. for a WordPress project, the configuration will look like this:
+By these default settings, the CSS/JavaScript/Fonts will go into a `cms/` folder in the projects' root directory. 
+
+To match the path, e.g. for a WordPress project, the configuration will look like this:
+```js
+cms: {
+    css: '../wordpress/wp-content/themes/twentyfifteen',
+    stylesheet: '../wordpress/wp-content/themes/twentyfifteen/style.css',
+    js: '../wordpress/wp-content/themes/twentyfifteen/js',
+    fonts: '../wordpress/wp-content/themes/twentyfifteen/fonts'
+}
+```
