@@ -1,10 +1,10 @@
-##### Setup
+#### Setup
 ######[First time setup](First-time-setup)
 ######[Getting started](Getting-started)
 
 ---
 
-##### Documentation
+#### Documentation
 
 ######[Get it running](Run-Pattern-Lab-and-Grunt)
 ######[Working with patternlab-scaffolding](Working-with-patternlab-scaffolding)
