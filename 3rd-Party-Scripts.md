@@ -15,7 +15,7 @@ plugins: {
 }
 ```
 
-For automatic injection in the HTML, go to `source/_patterns/00-atoms/00-meta/_01-foot.mustache` and add the injector-comments to the template:
+For automatic injection into the HTML, go to `source/_patterns/00-atoms/00-meta/_01-foot.mustache` and add the injector-comments to the template:
 ```mustache
 
     <!--DO NOT REMOVE-->
@@ -30,4 +30,4 @@ For automatic injection in the HTML, go to `source/_patterns/00-atoms/00-meta/_0
 
 The path to every JavaScript library/plugin referenced in `grunt/bowercopy.js` gets automatically injected between the comments now.
 
-You must restart grunt now.
+Subsequently you must restart grunt.
