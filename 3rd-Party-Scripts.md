@@ -1,5 +1,6 @@
 If you require 3rd party JavaScript like jQuery or any js-plugins in your project, consider managing them with [bower](http://bower.io/). Patternlab-scaffolding provides a workflow for this as well.
 
+### Example
 Let's assume you need [jquery-placeholder](https://github.com/mathiasbynens/jquery-placeholder) in your project. The first step is to install it (via bower):
 ```
 $ bower install jquery-placeholder
@@ -32,4 +33,5 @@ The path to every JavaScript library/plugin referenced in `grunt/bowercopy.js` g
 
 Subsequently you must restart grunt.
 
-**Note for cms:** For the cms is a single concatenated `vendor.min.js`-file delivered whcih you can reference for once in the foot-template of your cms.
+### Cms
+For the cms is a single concatenated `vendor.min.js`-file delivered whcih you can reference for once in the foot-template of your cms.
