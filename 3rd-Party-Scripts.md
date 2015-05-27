@@ -5,6 +5,9 @@ Let's assume you need [jquery-placeholder](https://github.com/mathiasbynens/jque
 ```
 $ bower install jquery-placeholder
 ```
+*developer-dependencies should be suffixed with `--save-dev`, otherwise `--save`*
+
+
 
 We now want to import that plugin from `bower_components` into our `source/` directory. **But we don't do this by hand!** We need to open `grunt/bowercopy.js`. Uncomment the "plugins" section and add the path to the just downloaded jquery-placeholder plugin:
 ```js
