@@ -12,4 +12,6 @@ $ php core/builder.php -wrp
 
 With these two commands running, you are prepared to work with Pattern Lab.
 
+---
+
 [Further information about the grunt tasks](Grunt-tasks).
