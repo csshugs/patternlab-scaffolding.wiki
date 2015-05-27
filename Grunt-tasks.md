@@ -9,7 +9,9 @@ Patternlab-scaffolding offers a few grunt tasks for you.
 - It compiles Sass, autoprefixes any vendor-specific properties and lints the compiled CSS.
 
 ### `$ grunt dev`
-`$ grunt dev` extends the `$ grunt`-task by starting a local server at [http://localhost:8000/](http://localhost:8000/) and watches any changes being made on the source code. If changes are detected, the relevant compilation takes effect and te browser is being reloaded.
+`$ grunt dev` extends the `$ grunt`-task by starting a local server at [http://localhost:8000/](http://localhost:8000/) and watches any changes being made on the source code. If changes are detected, the relevant compilation takes effect and the browser is reloaded.
+
+This is likely your most frequently used grunt task.
 
 ### `$ grunt sync`
 
