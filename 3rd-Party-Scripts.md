@@ -31,3 +31,5 @@ For automatic injection into the HTML, go to `source/_patterns/00-atoms/00-meta/
 The path to every JavaScript library/plugin referenced in `grunt/bowercopy.js` gets automatically injected between the comments now.
 
 Subsequently you must restart grunt.
+
+**Note for cms:** For the cms is a single concatenated `vendor.min.js`-file delivered whcih you can reference for once in the foot-template of your cms.
