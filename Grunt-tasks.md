@@ -19,4 +19,4 @@ This is likely your most frequently used grunt task.
 
 ### `$ grunt lint`
 
-`$ grunt lint` provides a task to lint your SCSS files according to [SCSS-Lint](https://github.com/brigade/scss-lint). Potential lint-errors are printed in the terminal. You can check the linters in the `.scss-lint`-lintfile and compare it with the [linters-docu](https://github.com/brigade/scss-lint/blob/master/lib/scss_lint/linter/README.md).
+`$ grunt lint` provides a task to lint your SCSS files according to [SCSS-Lint](https://github.com/brigade/scss-lint). Potential lint-errors are printed in the terminal. You can check the linters in the `.scss-lint`-file and compare it with the [linters-docu](https://github.com/brigade/scss-lint/blob/master/lib/scss_lint/linter/README.md).
