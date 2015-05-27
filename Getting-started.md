@@ -8,3 +8,5 @@ $ npm install
 
 $ bower install
 ```
+
+Then you are ready to [run patternlab and grunt](run-patternlab-and-grunt).
