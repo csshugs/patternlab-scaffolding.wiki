@@ -1,10 +1,9 @@
-#### Setup
+#### Documentation
 [First time setup](First-time-setup)
 
 [Getting started](Getting-started)
 
-
-#### Documentation
+---
 
 [Get it running](Run-Pattern-Lab-and-Grunt)
 
