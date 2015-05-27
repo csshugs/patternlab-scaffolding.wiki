@@ -5,7 +5,7 @@ Patternlab-scaffolding offers a few grunt tasks for you.
 
 - It cleans the public Pattern Lab folder.
 - It looks for new bower components to be injected.
-- It copys the images, fonts and JavaScript from `/source` to `/public`.
+- It copys the images, fonts and JavaScript from `source/` to `public/`.
 - It compiles Sass, autoprefixes any vendor-specific properties and lints the compiled CSS.
 
 ### `$ grunt dev`
