@@ -5,5 +5,4 @@ When the project already exists and you want to get it running on your local mac
 
 ---
 
-#####[Changelog](changelog)
-#####[Contributing](contributing)
+#####[Start working](Run-Pattern-Lab-and-Grunt)
