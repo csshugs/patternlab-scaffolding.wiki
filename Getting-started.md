@@ -1,6 +1,8 @@
-In order to work with patternlab-scaffolding, make sure everything is [set up properly](https://github.com/csshugs/patternlab-scaffolding/wiki/First-time-setup).
+If you haven't set up patternlab-scaffolding for your project initially yet, make sure to follow the instructions for the [First time setup](First-time-setup) before you continue reading this article.
 
-When you don't have the `/node_modules` and `/bower_components` yet, get them:
+---
+
+When patternlab-scaffolding was already set up for your project by someone else, or you are cloning the project onto another local machine, you need to get the node and bower dependencies:
 ```scss
 $ npm install
 
