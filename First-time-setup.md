@@ -16,7 +16,7 @@ $ bower install
 
 Then you'll need to run the init script:
 ```
-$ init
+$ sh init
 ```
 
 Generate Pattern Lab initially:
