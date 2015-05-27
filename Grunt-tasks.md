@@ -15,7 +15,6 @@ Patternlab-scaffolding offers a few grunt tasks for you.
 
 This is likely your most frequently used grunt task.
 
-[pseudo text](hallo)
 
 ### `$ grunt sync`
 
