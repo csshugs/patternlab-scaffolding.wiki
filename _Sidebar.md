@@ -18,6 +18,8 @@
 
 [CSS structure](css-structure)
 
+---
+
 [Contributing](Contributing)
 
 [Changelog](Changelog)
