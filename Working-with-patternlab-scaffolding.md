@@ -9,7 +9,7 @@ As long as you have `$ grunt dev` and `$ php core/builder.php -wrp` running in p
 
 
 ### Cms path adjustment
-When you are working with a content managment system such as WordPress, patternlab-scaffolding provides the feature to copy the CSS/JavaScript automatically to the correspondent path of the cms. Therefore you must adjust that path in `Gruntfile.js`:
+When you are working with a content managment system such as WordPress, patternlab-scaffolding provides the feature to copy the CSS/JavaScript/Fonts automatically to the correspondent path of the cms. Therefore you must adjust that path in the `Gruntfile.js`:
 ```js
 cms: {
     css: 'cms/css',
@@ -18,3 +18,4 @@ cms: {
     fonts: 'cms/fonts'
 }
 ```
+By these default settings, the CSS/JavaScript/Fonts will go into a `cms/` folder in the projects' root directory. To match the path, e.g. for a WordPress project, the configuration will look like this:
