@@ -5,5 +5,7 @@ When the project already exists and you want to get it running on your local mac
 
 ---
 
+### Documentation
+
 #####[Get it running](Run-Pattern-Lab-and-Grunt)
 #####[Working with patternlab-scaffolding](Working-with-patternlab-scaffolding)
