@@ -1,1 +1,1 @@
-All grunt task-files are stored in `grunt/`. Every grunt-plugin has a dedicated file. After editing a file, restart grunt.
+All grunt task-files are stored in `grunt/`. Each grunt-plugin has a dedicated file in that folder. After editing a file, restart grunt.
