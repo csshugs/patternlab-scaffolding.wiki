@@ -13,3 +13,8 @@ When the project already exists and you want to get it running on your local mac
 #####[Grunt tasks](Grunt-tasks)
 #####[Configuring Grunt tasks](Configuring-Grunt-tasks)
 #####[css-scaffold](css-scaffold)
+
+---
+
+#####[Changelog](Changelog)
+#####[Contributing](Contributing)
