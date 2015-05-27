@@ -10,7 +10,7 @@ in the second one, run
 $ php core/builder.php -wrp
 ```
 
-With these two commands running, you are prepared to [work with Pattern Lab](Working-with-patternlab-scaffolding) on http://localhost:8000/.
+With these two commands running, you are prepared to [work with Pattern Lab](Working-with-patternlab-scaffolding) on [http://localhost:8000/](http://localhost:8000/).
 
 ---
 
