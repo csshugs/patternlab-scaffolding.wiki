@@ -9,7 +9,7 @@ $ bower install jquery-placeholder
 
 
 
-We now want to import that plugin from `bower_components` into our `source/` directory. **But we don't do this by hand!** We need to open `grunt/bowercopy.js`. Uncomment the "plugins" section and add the path to the just downloaded jquery-placeholder plugin:
+We now want to import that plugin from `bower_components` into our `source/` directory. **But we don't do this by hand!** We need to open `grunt/bowercopy.js`. Uncomment the "plugins" section and add the path from main production script from `bower_components/`:
 ```js
 plugins: {
     src: [
@@ -34,7 +34,7 @@ For automatic injection into the HTML, go to `source/_patterns/00-atoms/00-meta/
 
 The path to every JavaScript library/plugin referenced in `grunt/bowercopy.js` gets automatically injected between the comments now.
 
-Subsequently you must **restart grunt**.
+Subsequently you must run `grunt bowerInject` after adding a new script.
 
 ### Cms
 A single concatenated `vendor.min.js`-file is delivered to the cms js-directory which you can reference for once in the foot-template of your cms. This file contains every JavaScript library/plugin you specified in `grunt/bowercopy.js`.
