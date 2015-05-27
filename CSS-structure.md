@@ -1,3 +1,3 @@
 The CSS folder- and file-structure is based on [itcss](https://www.youtube.com/watch?v=1OKZOV-iLj4). It is critical to understand and apply this Frontend architecture responsibly and conscientiously. That means allocating new files in the appropriate folder (layer) and keeping the [specificity order sane](http://csswizardry.com/2014/10/the-specificity-graph/).
 
-Because we are using [inuitcss](https://github.com/inuitcss), please obey [its instructions](https://github.com/inuitcss/getting-started).
+Because we are using [inuitcss](https://github.com/inuitcss), please obey [its instructions](https://github.com/inuitcss/getting-started) thoroughly.
