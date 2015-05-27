@@ -5,4 +5,4 @@ When the project already exists and you want to get it running on your local mac
 
 ---
 
-#####[Start working](Run-Pattern-Lab-and-Grunt)
+#####[Get it running](Run-Pattern-Lab-and-Grunt)
