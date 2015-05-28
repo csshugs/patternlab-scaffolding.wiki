@@ -3,9 +3,6 @@ When you are starting a brand new project with patternlab-scaffolding, follow th
 
 When the project already exists and you want to get it running on your local machine, have a look at [Getting started](Getting-started).
 
-
-[d](blub)
-
 ---
 
 ### Documentation
